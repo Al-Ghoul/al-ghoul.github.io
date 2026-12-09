@@ -32,7 +32,7 @@ git config --global user.email "بريدك الخاص@example.com"
 علي سبيل المثال، هذه صفحتي علي الـ[Github](https://github.com/al-ghoul)
 و هذا ما استخدم من إعدادات:
 ```bash
-git config --global user.name "Abdo .AlGhoul" # يمكن للمستخدم أن يكون أي إسم
+git config --global user.name "Abdulrahman AlGhoul" # يمكن للمستخدم أن يكون أي إسم
 git config --global user.email "Abdo.AlGhouul@gmail.com" # علي البريد أن يتطابق بما إستخدمت علي جيتهاب
 ```
 

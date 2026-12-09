@@ -1,4 +1,4 @@
-# Abdo .AlGhoul — Personal Blog
+# Abdulrahman AlGhoul — Personal Blog
 
 [**🖥️ Live Site**](https://al-ghoul.github.io)
 
@@ -88,7 +88,7 @@ Start from [`app/templates/leetcode-post.md`](app/templates/leetcode-post.md). I
 
 ---
 
-# مدونة عبدو الغول — مدونة شخصية
+# مدونة عبد الرحمن الغول — مدونة شخصية
 
 [**🖥️ الموقع المباشر**](https://al-ghoul.github.io)
 
