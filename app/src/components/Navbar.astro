@@ -145,19 +145,15 @@ let links: NavBarLink[] = navBarConfig.links.map(
 
 {
   import.meta.env.PROD && (
-    <Fragment
-      set:html={`
-        <script>
-            async function loadPagefind() {
-                const pagefind = await import(${JSON.stringify(url("/pagefind/pagefind.js"))});
-                await pagefind.options({ excerptLength: 20 });
-                pagefind.init();
-                window.pagefind = pagefind;
-                pagefind.search('');
-            }
-            loadPagefind();
-        </script>
-    `}
-    />
+    <script is:inline define:vars={{ scriptUrl: url("/pagefind/pagefind.js") }}>
+      async function loadPagefind() {
+        const pagefind = await import(scriptUrl);
+        await pagefind.options({ excerptLength: 20 });
+        pagefind.init();
+        window.pagefind = pagefind;
+        pagefind.search("");
+      }
+      loadPagefind();
+    </script>
   )
 }
